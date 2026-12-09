@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n=2 the segment is e₁ and u⁰=1. The factor n−2 makes the term written as β^(−1) identically zero. Both the paper's bound deg r₂ < −1 and Lean's truncated bound deg r₂ < 0 force r₂=0. At n=3 the bound likewise forces r₃=0.",
+      "clause": "generic-algebra",
+      "conclusion": "This presents the generic unital associative Temperley–Lieb algebra in (4.5)–(4.8).",
+      "definitions": "Fin (n−1) indexes e₁ through e_{n−1} starting at zero. RingQuot enforces the square relation, both orders of the adjacent relation, and the distant commutation relations.",
+      "dependencies": "The frozen Target.lean elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 using -DautoImplicit=false.",
+      "hypotheses": "β is an indeterminate over ℂ.",
+      "nonvacuity": "All n ≥ 2 enter the assertion. β is nonzero in the rational function field. The diagram basis gives a nonzero finite-dimensional algebra for each n, so the Hamiltonian has a monic minimal polynomial.",
+      "quantifiers": "The source uses n−1 generators at width n.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen posed the conjecture in arXiv:2206.14462v1 (2022), A.2, and retained it as B.2 in the fixed v2 (2023). The same authors give the finite examples and general upper bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=2 the segment is e₁ and u⁰=1. The factor n−2 makes the term written as β^(−1) identically zero. Both the paper's bound deg r₂ < −1 and Lean's truncated bound deg r₂ < 0 force r₂=0. At n=3 the bound likewise forces r₃=0.",
+      "clause": "segment",
+      "conclusion": "The fold has n−j−k−2 reflected box pairs, with every generator in range.",
+      "definitions": "The base cup–cap is e_{j+1}. Unbending each face of (4.41) gives 1+u e_i for the same adjacent strands, multiplying on the left for the upper box and on the right for the lower box.",
+      "dependencies": "The frozen Target.lean elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 using -DautoImplicit=false.",
+      "hypotheses": "The active strip contains n−j−k strands, at least two.",
+      "nonvacuity": "All n ≥ 2 enter the assertion. β is nonzero in the rational function field. The diagram basis gives a nonzero finite-dimensional algebra for each n, so the Hamiltonian has a monic minimal polynomial.",
+      "quantifiers": "One segment is used for every j,k ≥ 0 with j+k ≤ n−2.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen posed the conjecture in arXiv:2206.14462v1 (2022), A.2, and retained it as B.2 in the fixed v2 (2023). The same authors give the finite examples and general upper bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=2 the segment is e₁ and u⁰=1. The factor n−2 makes the term written as β^(−1) identically zero. Both the paper's bound deg r₂ < −1 and Lean's truncated bound deg r₂ < 0 force r₂=0. At n=3 the bound likewise forces r₃=0.",
+      "clause": "hamiltonian",
+      "conclusion": "The formula fixes the normalization and scalar used in (4.74).",
+      "definitions": "The generic second principal Hamiltonian is the sum of the segments weighted by u^(2k) and then scaled by u^(−(n−2)).",
+      "dependencies": "The frozen Target.lean elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 using -DautoImplicit=false.",
+      "hypotheses": "n ≥ 2 and u = −2/β lies in ℂ(β).",
+      "nonvacuity": "All n ≥ 2 enter the assertion. β is nonzero in the rational function field. The diagram basis gives a nonzero finite-dimensional algebra for each n, so the Hamiltonian has a monic minimal polynomial.",
+      "quantifiers": "The outer index runs from zero through n−2, and the inner index from zero through n−2−j.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen posed the conjecture in arXiv:2206.14462v1 (2022), A.2, and retained it as B.2 in the fixed v2 (2023). The same authors give the finite examples and general upper bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=2 the segment is e₁ and u⁰=1. The factor n−2 makes the term written as β^(−1) identically zero. Both the paper's bound deg r₂ < −1 and Lean's truncated bound deg r₂ < 0 force r₂=0. At n=3 the bound likewise forces r₃=0.",
+      "clause": "degree",
+      "conclusion": "The h-leading term of (B.22) is h^c_n, with the c_n of (4.78).",
+      "definitions": "Mathlib minpoly is the monic annihilating polynomial of least degree for the algebraic Hamiltonian. Nat division gives ⌊n/2⌋.",
+      "dependencies": "The frozen Target.lean elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 using -DautoImplicit=false.",
+      "hypotheses": "Finite dimensionality of the presentation follows from the diagram algebra.",
+      "nonvacuity": "All n ≥ 2 enter the assertion. β is nonzero in the rational function field. The diagram basis gives a nonzero finite-dimensional algebra for each n, so the Hamiltonian has a monic minimal polynomial.",
+      "quantifiers": "The degree equality is asserted at every n ≥ 2.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen posed the conjecture in arXiv:2206.14462v1 (2022), A.2, and retained it as B.2 in the fixed v2 (2023). The same authors give the finite examples and general upper bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=2 the segment is e₁ and u⁰=1. The factor n−2 makes the term written as β^(−1) identically zero. Both the paper's bound deg r₂ < −1 and Lean's truncated bound deg r₂ < 0 force r₂=0. At n=3 the bound likewise forces r₃=0.",
+      "clause": "next-coefficient",
+      "conclusion": "The sign, floor factor, c_{n−1}, 2-denominator and 4(n−2)/(n−1) coefficient match (B.22).",
+      "definitions": "The exponent c−1 picks out the next h coefficient. The map of ℂ[X] into ℂ(β) interprets the two explicit powers and their lower-degree remainder.",
+      "dependencies": "The frozen Target.lean elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 using -DautoImplicit=false.",
+      "hypotheses": "The remainder can have only powers below β^(n−3), with deg 0 = −∞.",
+      "nonvacuity": "All n ≥ 2 enter the assertion. β is nonzero in the rational function field. The diagram basis gives a nonzero finite-dimensional algebra for each n, so the Hamiltonian has a monic minimal polynomial.",
+      "quantifiers": "Each width has its own remainder polynomial and the same width is used throughout the formula.",
+      "scope_and_credit": "Xavier Poncini and Jørgen Rasmussen posed the conjecture in arXiv:2206.14462v1 (2022), A.2, and retained it as B.2 in the fixed v2 (2023). The same authors give the finite examples and general upper bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0a69cbeaefc5f424625bdb8437f3063abfc4b603e491594bd40ccc42240dc388",
+  "repository": "lean4human/L4H-20261209-033456-1E3E-poncini-rasmussen-2022-minpoly-degree-conjecture-b2",
+  "reviewer_operation": "site-review-FdmzEEec8KRBdg-7Y2jMGFFrUVxcE3XiI1NdXT5WhcU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Poncini and Rasmussen, arXiv:2206.14462v2, p. 38, Conjecture B.2, equation (B.22). The same assertion appears in arXiv:2206.14462v1, p. 37, Conjecture A.2, equation (A.22), dated 29 June 2022. RatFunc.X is β. A quotient of the free unital algebra enforces the relations. The segment fold adds a pair of reflected R boxes at each step. The two Fin sums give all j,k ≥ 0 with j+k ≤ n−2, and the scalar is u^(−(n−2)). The polynomial algebra map takes X to β and the WithBot degree bound admits the zero remainder. The ellipsis in the coefficient in (B.22) is represented by the lower-degree remainder. The outer ellipsis leaves all h powers below h^(c_n−1) free. At n=2 the segment is e₁ and u⁰=1. The factor n−2 makes the term written as β^(−1) identically zero. Both the paper's bound deg r₂ < −1 and Lean's truncated bound deg r₂ < 0 force r₂=0. At n=3 the bound likewise forces r₃=0.",
+  "source_digest": "336fcb5ed5e5544e7a407809d12a71331da1a0f06583f4730866ab993570f358",
+  "target_id": "proposition"
+}
