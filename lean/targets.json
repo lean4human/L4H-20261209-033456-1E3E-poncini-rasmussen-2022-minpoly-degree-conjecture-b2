@@ -24,6 +24,30 @@
           "value": "最小多项式次数等于第二个主哈密顿量所生成的子代数在有理函数域上的维数。次高项系数给出其幂之间关系式中环权参数的前两项。"
         }
       },
+      "review": {
+        "boundary_cases": "At n=2 the segment is e₁ and u⁰=1. The factor n−2 makes the term written as β^(−1) identically zero. Both the paper's bound deg r₂ < −1 and Lean's truncated bound deg r₂ < 0 force r₂=0. At n=3 the bound likewise forces r₃=0.",
+        "correspondence": {
+          "conclusion": "The monic minimal polynomial has degree c_n and its h^(c_n−1) coefficient is the signed factor times the two displayed β powers plus a polynomial of strictly smaller degree than the last displayed power.",
+          "correspondence": "RatFunc.X is β. A quotient of the free unital algebra enforces the relations. The segment fold adds a pair of reflected R boxes at each step. The two Fin sums give all j,k ≥ 0 with j+k ≤ n−2, and the scalar is u^(−(n−2)). The polynomial algebra map takes X to β and the WithBot degree bound admits the zero remainder.",
+          "definitions": "TL_n is the unital algebra of (4.5)–(4.8) over K = ℂ(β). Equation (4.41) defines the segment, equation (4.74) fixes the second Hamiltonian, and (4.77)–(4.78) define the minimal polynomial degree and central binomial coefficient.",
+          "hypotheses": "The width n is an integer at least two. β is an indeterminate and u is −2/β in K.",
+          "reviewer": "site-review-FdmzEEec8KRBdg-7Y2jMGFFrUVxcE3XiI1NdXT5WhcU",
+          "scope": "This target covers both clauses of (B.22) for the generic second principal Hamiltonian. Proposition 4.13 and (4.81) give the upper bound and full degree through n=6. Equations (B.18)–(B.21) give the coefficient through n=5.",
+          "source_statement": "Poncini and Rasmussen, arXiv:2206.14462v2, p. 38, Conjecture B.2, equation (B.22). The same assertion appears in arXiv:2206.14462v1, p. 37, Conjecture A.2, equation (A.22), dated 29 June 2022."
+        },
+        "dependencies": "The frozen Target.lean elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 using -DautoImplicit=false.",
+        "domains": "The coefficient field is RatFunc ℂ with β = RatFunc.X. The formal polynomial variable h in minpoly is distinct from the variable β in the coefficient field and in the remainder polynomial.",
+        "evidence": {
+          "audit_sha256": "bb9715900561e4ae3cbd53bfb674980eb11dea3ffc349e3e5c5b770df0d4a02c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0a69cbeaefc5f424625bdb8437f3063abfc4b603e491594bd40ccc42240dc388"
+        },
+        "nonvacuity": "All n ≥ 2 enter the assertion. β is nonzero in the rational function field. The diagram basis gives a nonzero finite-dimensional algebra for each n, so the Hamiltonian has a monic minimal polynomial.",
+        "preparer": "site-publication-f1f90fcfb810f77b962598abb0d9eabcaef1edc5",
+        "reviewer": "site-review-FdmzEEec8KRBdg-7Y2jMGFFrUVxcE3XiI1NdXT5WhcU",
+        "source_sha256": "336fcb5ed5e5544e7a407809d12a71331da1a0f06583f4730866ab993570f358",
+        "target_digest": "ba826215baa841cc804888238778cd7ec46678b506b7f03d2916a5ca671095f0"
+      },
       "source": {
         "authors": [
           "Xavier Poncini",
@@ -35,7 +59,7 @@
         "revision": "f1f90fcfb810f77b962598abb0d9eabcaef1edc5",
         "sha256": "336fcb5ed5e5544e7a407809d12a71331da1a0f06583f4730866ab993570f358"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ba826215baa841cc804888238778cd7ec46678b506b7f03d2916a5ca671095f0"
     }
   }
